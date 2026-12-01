@@ -1,9 +1,3 @@
-# Enterprise Customer Churn & Cohort Data Warehouse
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Data Architecture](https://img.shields.io/badge/Architecture-Medallion-blue?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
-
 ## 📌 Business Problem
 For SaaS companies, tracking Monthly Recurring Revenue (MRR) and Cohort Retention using raw transactional data is computationally expensive and error-prone. This project builds a fully automated, highly optimized SQL Data Warehouse to calculate financial metrics and predict churn, isolating heavy analytical workloads from the production application database.
 
